@@ -1,0 +1,25 @@
+{
+  "dataset": "synthetic_vehicle_telemetry",
+  "risk_thresholds": {
+    "watch": 0.35,
+    "high": 0.65
+  },
+  "weights": {
+    "temp": 0.3,
+    "vibration": 0.25,
+    "error_rate": 0.25,
+    "age_hours": 0.2
+  },
+  "limits": {
+    "engine_temp_c": 115.0,
+    "vibration_mm_s": 12.0,
+    "battery_v_min": 11.5
+  },
+  "drift": {
+    "max_mean_shift_pct": 20.0
+  },
+  "maintenance": {
+    "high_risk_window_hours": 72,
+    "watch_window_hours": 168
+  }
+}

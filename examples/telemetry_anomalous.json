@@ -1,0 +1,29 @@
+[
+  {
+    "vehicle_id": "V004",
+    "ts": "2026-12-01T08:00:00Z",
+    "engine_temp_c": 130,
+    "vibration_mm_s": 15,
+    "error_count": 2,
+    "operating_hours": 5000,
+    "battery_v": 12.0
+  },
+  {
+    "vehicle_id": "",
+    "ts": "2026-12-01T08:00:00Z",
+    "engine_temp_c": 90,
+    "vibration_mm_s": 3,
+    "error_count": 0,
+    "operating_hours": 100,
+    "battery_v": 12.5
+  },
+  {
+    "vehicle_id": "V001",
+    "ts": "2026-12-01T08:00:00Z",
+    "engine_temp_c": 88,
+    "vibration_mm_s": 3.1,
+    "error_count": 0,
+    "operating_hours": 1200,
+    "battery_v": 12.6
+  }
+]
